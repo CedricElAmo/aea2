@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos - Mi Tienda</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="products.html">Productos</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Productos Destacados</h1>
+      <div class="product">
+        <img src="images/maceta1.jpg" alt="Maceta Moderna">
+        <p>Maceta Moderna</p>
+        <p>$30</p>
+        <button onclick="addToCart({ name: 'Maceta Moderna', price: 30 })">Comprar</button>
+      </div>
+      <div class="product">
+        <img src="images/mesa1.jpg" alt="Mesa de Cuarzo">
+        <p>Mesa de Cuarzo</p>
+        <p>$200</p>
+        <button onclick="addToCart({ name: 'Mesa de Cuarzo', price: 200 })">Comprar</button>
+      </div>
+    </section>
+    <section id="cart">
+  <h2>Carrito</h2>
+  <div id="cart-items">
+    <p>No tienes productos en tu carrito.</p>
+  </div>
+  <button onclick="checkout()">Finalizar Compra</button>
+</section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mi Tienda</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
